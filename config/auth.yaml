@@ -1,0 +1,13 @@
+
+# Authentication and connection settings for the Apollo API. This file contains non-sensitive configuration only.
+# Actual secrets (API keys) are never stored here and must be provided via environment variables.
+
+apollo:
+  # Name of the environment variable that stores the Apollo API key.
+  # The application will read the key at runtime using this name.
+  api_key_env: "APOLLO_API_KEY"
+
+  # Base URL for the Apollo API.
+  # Centralizing this here makes it easy to switch API versions
+  # or environments without modifying application code.
+  base_url: "https://api.apollo.io/api/v1"
